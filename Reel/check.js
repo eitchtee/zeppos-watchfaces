@@ -63,7 +63,7 @@ function run(at, screenType = 1, language = 20, noVibrate = false) {
 // right on the first frame, before any timer fires
 let f = run([2026, 12, 31, 20, 42, 18])
 assert.strictEqual(f.texts(), '42 0 03 17')
-assert.strictEqual(run([2027, 1, 1, 0, 10, 0]).texts(), '00 364 23 50')
+assert.strictEqual(run([2027, 1, 1, 0, 2, 0]).texts(), '00 364 23 58')
 assert.strictEqual(run([2028, 1, 1, 12, 0, 0]).texts(), '00 365 12 00')  // leap year
 
 // the sweep advances, holds on its last frame, and restarts with the second
@@ -102,8 +102,10 @@ assert(f.vib.on)
 f.set(2027, 1, 1, 0, 0, 9); f.tick(); assert(f.vib.on)
 f.set(2027, 1, 1, 0, 0, 10); f.tick(); assert(!f.vib.on)
 assert.strictEqual(seen.size, 27)  // every colour and frame plays, clock standing still
-f.set(2027, 1, 1, 0, 10, 0); f.tick()
-assert.strictEqual(f.texts(), '00 364 23 50')
+f.set(2027, 1, 1, 0, 1, 59); f.tick()
+assert.strictEqual(f.imgs()[0], 'bg/card.png')
+f.set(2027, 1, 1, 0, 2, 0); f.tick()
+assert.strictEqual(f.texts(), '00 364 23 58')
 
 // same seconds left in another year, clock stopped: the year must still update
 f = run([2002, 1, 1, 0, 0, 1])
@@ -111,7 +113,7 @@ f.set(2025, 1, 1, 0, 0, 1); f.tick()
 assert.strictEqual(f.texts(), '2025')
 
 // opening the face on the card doesn't buzz; no vibration support still counts down
-assert.deepStrictEqual(run([2027, 1, 1, 0, 3, 0]).buzzes, [])
+assert.deepStrictEqual(run([2027, 1, 1, 0, 1, 0]).buzzes, [])
 assert(run([2026, 12, 31, 23, 59, 55], 1, 20, true).imgs().includes('final/5.png'))
 
 // pause stops the timer, resume redraws at once; no timer in always-on

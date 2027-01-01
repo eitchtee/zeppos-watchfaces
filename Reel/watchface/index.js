@@ -6,7 +6,7 @@ const F = {"sec": ["font/sec/0.png", "font/sec/1.png", "font/sec/2.png", "font/s
 const NORMAL = hmUI.show_level.ONLY_NORMAL
 const AOD = hmUI.show_level.ONLY_AOD
 const TICK_MS = 100
-const CARD_MINUTES = 10  // how long the midnight title card stays up
+const CARD_MINUTES = 2  // how long the midnight title card stays up
 const AWAKE_FROM = 60    // seconds before midnight when the screen stops sleeping
 
 function img(pos, src, show_level = NORMAL) {

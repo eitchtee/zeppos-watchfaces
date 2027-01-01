@@ -9,7 +9,7 @@ old movie. The seconds fill the frame and a hand wipes the circle once a second.
 |---|---|
 | All year | Seconds in the circle; days, hours and minutes in the bar below; time at the top |
 | Last 10 seconds | The frame turns red and one huge digit counts 10 to 1, with a tap on the wrist for each |
-| 00:00 to 00:10 on January 1 | Title card with the new year and a greeting over fireworks, with 10 seconds of vibration, then the next countdown starts |
+| 00:00 to 00:02 on January 1 | Title card with the new year and a greeting over fireworks, with 10 seconds of vibration, then the next countdown starts |
 | AOD | Dimmed time only: no timer runs there, so a countdown would be wrong |
 
 From one minute before midnight, the face asks the watch to keep the screen on
