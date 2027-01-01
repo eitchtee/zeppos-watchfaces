@@ -7,6 +7,7 @@ Each face picks its language from the watch's system language.
 |---|---|---|---|
 | [Retro](Retro/): Casio-style LCD | <img src="Retro/preview.png" width="180" alt="Retro"> | <img src="Retro/preview_aod.png" width="180" alt="Retro always-on display"> | [Retro.zip](https://github.com/eitchtee/zeppos-watchfaces/releases/latest/download/Retro.zip) · [Retro.zab](https://github.com/eitchtee/zeppos-watchfaces/releases/latest/download/Retro.zab) |
 | [Meter](Meter/): residential energy meter with rolling drums | <img src="Meter/preview.png" width="180" alt="Meter"> | <img src="Meter/preview_aod.png" width="180" alt="Meter always-on display"> | [Meter.zip](https://github.com/eitchtee/zeppos-watchfaces/releases/latest/download/Meter.zip) · [Meter.zab](https://github.com/eitchtee/zeppos-watchfaces/releases/latest/download/Meter.zab) |
+| [New Year's Reel](Reel/): New Year countdown as a cinema film leader | <img src="Reel/preview.png" width="180" alt="New Year's Reel"> | <img src="Reel/preview_aod.png" width="180" alt="New Year's Reel always-on display"> | [NewYearsReel.zip](https://github.com/eitchtee/zeppos-watchfaces/releases/latest/download/NewYearsReel.zip) · [NewYearsReel.zab](https://github.com/eitchtee/zeppos-watchfaces/releases/latest/download/NewYearsReel.zab) |
 
 ## Install
 
@@ -33,8 +34,8 @@ The Seven Segment font is free for personal use, so it isn't in this repo.
 Download it from [dafont](https://www.dafont.com/seven-segment.font) and save it
 as `tools/fonts/SevenSegment.ttf`.
 
-Meter uses Bahnschrift, which ships with Windows 10 and later. On another
-system, see the note at the top of `Meter/design.py`.
+Meter and Reel use fonts that ship with Windows 10 and later. On another
+system, see the note at the top of each `design.py`.
 
 ### Build
 
@@ -94,7 +95,9 @@ To add a face to the table above, link its files under
 ## Publishing a release
 
 The download links point at the latest release, so each release must carry
-every face. Upload `dist/<appName>.zip` and the `.zab` renamed to `<appName>.zab`:
+every face. Upload `dist/<appName>.zip` and the `.zab` renamed to `<appName>.zab`.
+New Year's Reel goes up as `NewYearsReel.zip` and `NewYearsReel.zab`, with no
+spaces or apostrophe in the link:
 
 ```sh
 cp Retro/dist/*.zab Retro/dist/Retro.zab
