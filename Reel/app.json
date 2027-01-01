@@ -5,8 +5,8 @@
     "appName": "New Year's Reel",
     "appType": "watchface",
     "version": {
-      "code": 1,
-      "name": "1.0.0"
+      "code": 2,
+      "name": "1.0.1"
     },
     "vender": "trotta",
     "description": "New Year countdown film leader watchface",
